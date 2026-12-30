@@ -5,7 +5,7 @@
     "forceConsistentCasingInFileNames": true,
     "lib": ["dom", "es2019"],
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "outDir": "tmp",
     "rootDir": "src",
     "skipLibCheck": false,
