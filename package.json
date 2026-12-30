@@ -46,5 +46,5 @@
     "test:coverage": "rm -rf coverage && tsc --noEmit && jest --coverage"
   },
   "types": "dist/index.d.ts",
-  "version": "1.0.17"
+  "version": "1.0.18"
 }
