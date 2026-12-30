@@ -6,4 +6,7 @@ module.exports = {
   coverageProvider: "babel",
   coverageReporters: ["html", "cobertura"],
   testEnvironment: "node",
+  transform: {
+    "^.+\\.tsx?$": ["ts-jest", { tsconfig: { types: ["jest"] } }],
+  },
 };
